@@ -1,0 +1,11 @@
+title,description,posted_date,location,salary,skills,availability,source,company,contract_type,experience_level,collection_week
+Frontend Developer,"Build and maintain responsive web interfaces",2026-12-01,Casablanca,"10000-14000 MAD","React; TypeScript; JavaScript; CSS",On-site,Rekrute,Atlas Digital,CDI,Junior,2026-W49
+Backend Developer,"Develop REST APIs and business services",2026-12-02,Rabat,"12000-17000 MAD","Node.js; NestJS; PostgreSQL; Docker",Hybrid,Indeed,NorthTech,CDI,Intermediate,2026-W49
+Full-Stack Developer,"Work on frontend and backend features for a SaaS product",2026-12-03,Casablanca,,"React; Node.js; MongoDB; Git",On-site,LinkedIn,MarocCloud,CDI,Intermediate,2026-W49
+Laravel Developer,"Create and maintain PHP applications",2026-12-04,Marrakech,"8000-12000 MAD","PHP; Laravel; MySQL; Git",On-site,Rekrute,WebCasa,CDI,Junior,2026-W49
+Mobile Developer,"Develop cross-platform mobile applications",2026-12-05,Tangier,"10000-15000 MAD","React Native; Expo; TypeScript; REST API",Hybrid,Stagiaires.ma,MobileLab,CDI,Junior,2026-W49
+DevOps Engineer,"Automate deployments and manage cloud infrastructure",2026-12-08,Rabat,"16000-22000 MAD","Docker; Kubernetes; AWS; Linux; CI/CD",Remote,LinkedIn,CloudMaroc,CDI,Senior,2026-W50
+QA Automation Engineer,"Create automated tests for web applications",2026-12-09,Casablanca,"9000-13000 MAD","Playwright; Selenium; JavaScript; SQL",On-site,Indeed,QualitySoft,CDI,Intermediate,2026-W50
+Frontend Developer,"Develop user interfaces using React",2026-12-10,Agadir,,"React; JavaScript; Tailwind CSS; Git",Hybrid,Rekrute,AgriTech Maroc,CDD,Junior,2026-W50
+Data Engineer,"Build data pipelines and maintain analytical databases",2026-12-11,Casablanca,"15000-21000 MAD","Python; SQL; Airflow; PostgreSQL; Docker",On-site,LinkedIn,DataWorks,CDI,Senior,2026-W50
+Full-Stack Developer,"Participate in the design and development of web platforms",2026-12-12,Fez,"9000-14000 MAD","Vue.js; Laravel; MySQL; REST API",On-site,Stagiaires.ma,FezTech,CDI,Junior,2026-W50

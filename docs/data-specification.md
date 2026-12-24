@@ -1,0 +1,12 @@
+title
+description
+posted_date
+location
+salary
+skills
+availability
+source
+company
+contract_type
+experience_level
+collection_week
