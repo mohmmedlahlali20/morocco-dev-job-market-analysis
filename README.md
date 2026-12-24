@@ -1,0 +1,1 @@
+morocco-dev-job-market-analysis
